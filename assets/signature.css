@@ -1,0 +1,87 @@
+/* FB Signature Realty — brand lockup with the original gold monogram. */
+.site-header {
+  height: auto;
+  min-height: 104px;
+}
+.site-header .signature-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  flex: 0 1 auto;
+  color: #304038;
+  font: inherit;
+  text-decoration: none;
+}
+.site-header .signature-brand img.signature-mark {
+  display: block;
+  flex: 0 0 auto;
+  width: 48px;
+  height: 63px;
+  object-fit: contain;
+}
+.site-header .signature-brand span {
+  margin: 0;
+  color: inherit;
+}
+.site-header .signature-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  line-height: 1.2;
+}
+.site-header .signature-wordmark {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0 7px;
+  font: 600 24px/1.1 Georgia, "Times New Roman", serif;
+  letter-spacing: -.025em;
+}
+.site-header .signature-wordmark .signature-descriptor {
+  color: #786230;
+  font: 700 12px/1.2 Inter, Arial, sans-serif;
+  letter-spacing: .12em;
+}
+.site-header .signature-agent {
+  font: 500 12px/1.3 Inter, Arial, sans-serif;
+}
+.site-header .signature-brokerage {
+  font: 650 12px/1.3 Inter, Arial, sans-serif;
+}
+.hero-visual .hero-mark {
+  background: url("home-1.png") center / contain no-repeat;
+  width: clamp(90px, 13vw, 185px);
+  aspect-ratio: 161 / 211;
+  right: 5%;
+  bottom: 2%;
+  opacity: .11;
+  filter: brightness(0) invert(1);
+}
+.site-header .signature-brand:focus-visible {
+  outline: 2px solid #ad9147;
+  outline-offset: 4px;
+}
+@media (min-width: 1281px) and (max-width: 1500px) {
+  .site-header { padding-inline: 24px; gap: 16px; }
+  .site-header .main-nav { gap: 16px; }
+}
+@media (max-width: 650px) {
+  .site-header { min-height: 86px; padding: 9px 12px; gap: 8px; }
+  .site-header .signature-brand { gap: 8px; }
+  .site-header .signature-brand img.signature-mark { width: 36px; height: 47px; }
+  .site-header .signature-wordmark { font-size: 21px; gap: 0 5px; }
+  .site-header .signature-wordmark .signature-descriptor { font-size: 10px; letter-spacing: .09em; }
+  .site-header .signature-agent,
+  .site-header .signature-brokerage { font-size: 11px; }
+  .site-header .mobile-menu > .menu-toggle { padding-inline: 3px; gap: 4px; }
+}
+@media (max-width: 380px) {
+  .site-header { gap: 5px; padding-inline: 9px; }
+  .site-header .signature-brand { gap: 6px; }
+  .site-header .signature-brand img.signature-mark { width: 30px; height: 40px; }
+  .site-header .signature-wordmark { font-size: 19px; }
+  .site-header .signature-agent,
+  .site-header .signature-brokerage { font-size: 10.5px; }
+}
