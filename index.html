@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="Thoughtful residential, investment, commercial, and business real estate guidance across the GTA — informed by market insight, economic perspective, and engineering discipline." name="description"/>
-<title>FB Signature Estates | Flor Behrouzshad | GTA Real Estate</title>
+<title>Flor Signature Estates | Flor Behrouzshad | GTA Real Estate</title>
 <link rel="icon" type="image/png" href="assets/home-1.png"/>
 <style>:root{
   --ink:#1c1d1b;--muted:#676b67;--paper:#f7f5ef;--white:#fff;--gold:#ad9147;--gold-soft:#d8c88f;
@@ -86,10 +86,10 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,inp
 </head>
 <body>
 <header class="site-header" id="top">
-<a class="brand signature-brand" href="index.html" aria-label="FB Signature Estates — Flor Behrouzshad" dir="ltr">
+<a class="brand signature-brand" href="index.html" aria-label="Flor Signature Estates — Flor Behrouzshad" dir="ltr">
   <img class="signature-mark" alt="FB" src="assets/home-1.png" width="161" height="211"/>
   <span class="signature-copy">
-    <span class="signature-wordmark">Signature <span class="signature-descriptor">ESTATES</span></span>
+    <span class="signature-wordmark">Flor Signature <span class="signature-descriptor">ESTATES</span></span>
     <span class="signature-agent">Flor Behrouzshad · Real Estate Agent</span>
     <span class="signature-brokerage">Global Bricks Realty Inc., Brokerage</span>
   </span>
@@ -165,7 +165,7 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,inp
 <article class="insight-key"><span>02</span><p class="insight-label">The Key Signal</p><h3>What matters most?</h3><p>The connections that help explain why an idea matters and how it could affect everyday decisions.</p></article>
 <article><span>03</span><p class="insight-label">My View</p><h3>What could it mean?</h3><p>A considered perspective, grounded in evidence and experience, with practical questions to take forward.</p></article>
 </div>
-<div class="insights-footer"><p>Real estate · Economics and policy · Engineering and design · Experience and perspective</p><a class="button button-outline" href="https://www.instagram.com/fb_signature_estates/" rel="noreferrer" target="_blank">Follow Insights on Instagram</a></div>
+<div class="insights-footer"><p>Real estate · Economics and policy · Engineering and design · Experience and perspective</p><a class="button button-outline" href="https://www.instagram.com/flor_signature_estates/" rel="noreferrer" target="_blank">Follow Insights on Instagram</a></div>
 </section>
 <section aria-labelledby="support-title" class="support section-pad"><p class="eyebrow">Professional Support</p><div><h2 id="support-title">Multidisciplinary Support</h2><p>Flor works to bring thoughtful preparation, specialist insight, and professional care to every stage of each transaction, with the support of a strong team of professionals across relevant disciplines.</p></div></section>
 <section aria-labelledby="client-perspectives-title" class="client-perspectives section-pad" id="client-perspectives">
@@ -177,7 +177,7 @@ img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,inp
 </div>
 </section>
 <section aria-labelledby="contact-title" class="contact section-pad" id="contact">
-<div class="contact-copy"><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s begin with the right questions.</h2><p>Whether you are considering a home, an investment, a commercial property, or a business opportunity, the first step is understanding what the decision needs to accomplish.</p><div class="contact-links"><a href="tel:+16472363747"><span>Phone</span>647-236-3747</a><a href="mailto:florbehrouzshad@gmail.com"><span>Email</span>florbehrouzshad@gmail.com</a><a href="https://www.instagram.com/fb_signature_estates/" rel="noreferrer" target="_blank"><span>Instagram</span>@fb_signature_estates</a></div></div>
+<div class="contact-copy"><p class="eyebrow">Contact</p><h2 id="contact-title">Let’s begin with the right questions.</h2><p>Whether you are considering a home, an investment, a commercial property, or a business opportunity, the first step is understanding what the decision needs to accomplish.</p><div class="contact-links"><a href="tel:+16472363747"><span>Phone</span>647-236-3747</a><a href="mailto:florbehrouzshad@gmail.com"><span>Email</span>florbehrouzshad@gmail.com</a><a href="https://www.instagram.com/flor_signature_estates/" rel="noreferrer" target="_blank"><span>Instagram</span>@flor_signature_estates</a></div></div>
 <form action="mailto:florbehrouzshad@gmail.com" class="contact-form" enctype="text/plain" method="post">
 <label>Name<input autocomplete="name" name="name" required="" type="text"/></label><label>Email<input autocomplete="email" name="email" required="" type="email"/></label>
 <label>I’m interested in<select name="interest" required=""><option value="">Please select</option><option>Buying</option><option>Selling</option><option>Investment Property</option><option>Commercial Property</option><option>Business Opportunity</option><option>Pre-Construction</option><option>General Consultation</option></select></label>
@@ -208,6 +208,35 @@ document.querySelectorAll('.service-card details').forEach(detail => {
 });
 
 document.querySelector('#year').textContent = new Date().getFullYear();
+</script>
+<script>(() => {
+  // Map the additional lettering onto the original photo's coordinate space,
+  // including the centered object-fit: cover crop used in the hero.
+  const photos = document.querySelectorAll('.hero-visual > img[src$="home-2-estates.webp"], .identity-image > img[src$="home-2-estates.webp"]');
+  photos.forEach(img => {
+    const label = document.createElement('span');
+    label.className = 'photo-brand-name';
+    label.setAttribute('aria-hidden', 'true');
+    label.textContent = 'Flor';
+    img.insertAdjacentElement('afterend', label);
+    const update = () => {
+      const rect = img.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const parentRect = img.parentElement.getBoundingClientRect();
+      const scale = Math.max(rect.width / 1117, rect.height / 1408);
+      const x = rect.left - parentRect.left + (rect.width - 1117 * scale) / 2 + 270 * scale;
+      const y = rect.top - parentRect.top + (rect.height - 1408 * scale) / 2 + 88 * scale;
+      Object.assign(label.style, {
+        left: x + 'px', top: y + 'px', fontSize: 25 * scale + 'px',
+        display: x >= 0 && y >= 0 ? 'block' : 'none'
+      });
+    };
+    img.addEventListener('load', update);
+    if ('ResizeObserver' in window) new ResizeObserver(update).observe(img);
+    window.addEventListener('resize', update);
+    update();
+  });
+})();
 </script>
 </body>
 </html>
