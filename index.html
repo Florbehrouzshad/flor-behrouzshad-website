@@ -213,34 +213,5 @@ document.querySelectorAll('.service-card details').forEach(detail => {
 
 document.querySelector('#year').textContent = new Date().getFullYear();
 </script>
-<script>(() => {
-  // Map the additional lettering onto the original photo's coordinate space,
-  // including the centered object-fit: cover crop used in the hero.
-  const photos = document.querySelectorAll('.hero-visual > img[src$="home-2-estates.webp"], .identity-image > img[src$="home-2-estates.webp"]');
-  photos.forEach(img => {
-    const label = document.createElement('span');
-    label.className = 'photo-brand-name';
-    label.setAttribute('aria-hidden', 'true');
-    label.textContent = 'Flor';
-    img.insertAdjacentElement('afterend', label);
-    const update = () => {
-      const rect = img.getBoundingClientRect();
-      if (!rect.width || !rect.height) return;
-      const parentRect = img.parentElement.getBoundingClientRect();
-      const scale = Math.max(rect.width / 1117, rect.height / 1408);
-      const x = rect.left - parentRect.left + (rect.width - 1117 * scale) / 2 + 270 * scale;
-      const y = rect.top - parentRect.top + (rect.height - 1408 * scale) / 2 + 88 * scale;
-      Object.assign(label.style, {
-        left: x + 'px', top: y + 'px', fontSize: 25 * scale + 'px',
-        display: x >= 0 && y >= 0 ? 'block' : 'none'
-      });
-    };
-    img.addEventListener('load', update);
-    if ('ResizeObserver' in window) new ResizeObserver(update).observe(img);
-    window.addEventListener('resize', update);
-    update();
-  });
-})();
-</script>
 </body>
 </html>

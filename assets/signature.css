@@ -1,4 +1,4 @@
-/* Flor Signature Estates — brand lockup with the original gold monogram. */
+/* FB Signature Estates — brand lockup with the original gold monogram. */
 .site-header {
   height: auto;
   min-height: 104px;
@@ -86,19 +86,4 @@
   .site-header .signature-brokerage { font-size: 10.5px; }
 }
 
-/* The original photograph and FB monogram stay untouched; the added brand
-   word is rendered above the existing wall lettering on both home pages. */
 .identity-image { position: relative; overflow: hidden; }
-.photo-brand-name {
-  display: none;
-  position: absolute;
-  z-index: 1;
-  pointer-events: none;
-  direction: ltr;
-  white-space: nowrap;
-  font-family: "Times New Roman", Georgia, serif;
-  font-weight: 400;
-  line-height: 1;
-  color: #cab28e;
-  text-shadow: 1px 2px 2px rgba(21,15,9,.75);
-}
